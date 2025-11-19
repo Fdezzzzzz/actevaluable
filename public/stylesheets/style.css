@@ -1,0 +1,202 @@
+@import "theme.css";
+
+body {
+    background: var(--gradient-bg);
+    margin: 0;
+    font-family: var(--font-family);
+    color: #333;
+}
+
+/* Cabecera */
+#cabecera {
+    width: 100%;
+    background: var(--gradient-main);
+    color: var(--white);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 32px 48px 18px 48px;
+    box-sizing: border-box;
+}
+/*Con logo me refiero al texto que aparece que pone Mi Aplicación*/
+.logo {
+    font-size: 2rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+/*Menu de navegación*/
+#menu-header ul {
+    list-style: none;
+    margin: 0;
+    display: flex;
+    gap: 32px;
+    font-size: 1.15rem;
+    padding: 0;
+}
+/*Enlaces del menu de navegación*/
+#menu-header a {
+    color: var(--white);
+    text-decoration: none;
+    padding: 7px 18px;
+    border-radius: 6px;
+    transition: box-shadow 0.22s, background 0.18s;
+    position: relative;
+    z-index: 1;
+}
+
+
+#menu-header a:hover {
+    background: var(--main-morado);
+    color: var(--white);
+    box-shadow: 0 10px 18px -8px #764ba2cc;
+    font-weight: bold;
+}
+
+/*contenido principal */
+#hero {
+    min-height: 100vh; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: transparent;
+    position: relative;
+}
+
+#hero-content {
+    background: var(--white);
+    border-radius: 30px;
+    box-shadow: 0 4px 32px rgba(102,126,234,0.10);
+    display: flex;
+    gap: 38px;
+    padding: 54px 54px;
+    width: 78vw;
+    max-width: 1200px;
+    align-items: center;
+    margin: 48px 0;
+}
+
+.bienvenida {
+    flex: 2 1 340px;
+}
+.bienvenida h1 {
+    color: var(--main-morado);
+    margin: 0 0 24px 0;
+    font-size: 2.7rem;
+    font-weight: bold;
+}
+
+.bienvenida p {
+    font-size: 1.23rem;
+    margin-bottom: 15px;
+    color: #5c5c5c;
+}
+
+.opciones {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    flex: 1 1 250px;
+    align-items: stretch;
+}
+
+.opcion {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: stretch;
+    min-height: 110px;
+    min-width: 250px;   
+    border-radius: 22px;
+    color: var(--white);
+    font-size: 1.35rem;
+    font-weight: 500;
+    background: var(--gradient-main);
+    box-shadow: 0 2px 18px rgba(102,126,234,0.10);
+    cursor: pointer;
+    transition: transform 0.20s, padding 0.20s;
+    user-select: none;
+    padding: 22px 26px;
+    position: relative;
+}
+
+.opcion:hover {
+    transform: scale(1.04);
+    box-shadow: 0 4px 38px rgba(118,75,162,0.19);
+}
+
+.opcion.activa {
+    justify-content: flex-start;
+    padding: 30px 26px;
+}
+
+.texto-opcion {
+    text-align: center;
+    display: block;
+    transition: font-size 0.18s, text-align 0.18s, margin 0.18s;
+    margin: 0;
+}
+
+.opcion.activa .texto-opcion {
+    font-size: 1.05rem;
+    text-align: left;
+    margin-bottom: 12px;
+}
+
+/* Formularios */
+
+.formulario {
+    display: none;
+    flex-direction: column;
+    gap: 18px;
+    margin-top: 16px;
+    background: var(--fondoclaro);
+    padding: 28px 18px;
+    border-radius: 19px;
+    box-shadow: 0 2px 10px rgba(102,126,234,0.09);
+    width: 100%;
+}
+
+.opcion.activa .formulario {
+    display: flex;
+}
+
+.formulario input {
+    padding: 12px 17px;
+    font-size: 1.08rem;
+    border: 1px solid var(--border-color);
+    border-radius: 9px;
+    margin-bottom: 8px;
+    outline: none;
+}
+
+.formulario button {
+    background: var(--main-morado);
+    color: var(--white);
+    padding: 12px;
+    border: none;
+    border-radius: 9px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.18s;
+}
+
+.formulario button:hover {
+    background: var(--fondoclaro);
+}
+
+/* Footer */
+#pie {
+    width: 100%;
+    background: var(--footer);
+    color: var(--white);
+    text-align: center;
+    padding: 20px;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+}
+
+#footer-info p {
+    margin: 0;
+}

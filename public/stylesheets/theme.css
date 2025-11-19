@@ -1,0 +1,22 @@
+:root {
+
+    /*Colores principales*/
+    --main-morado: #667eea;
+    --second-moradp: #764ba2;
+    --fondoclaro: #f5f7fa;
+    --fondogris: #c3cfe2;
+
+    /*Colores accion*/
+    --border-color: #e0e0e0;
+    --cancel-bg: #f0f0f0;
+    --footer: #2c3e50;
+    --white: #fff;
+
+    /*Gradientes*/
+    --gradient-main: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    --gradient-bg: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+
+    /*Fuentes*/
+    --font-family: 'sans-serif';
+  }
+  
